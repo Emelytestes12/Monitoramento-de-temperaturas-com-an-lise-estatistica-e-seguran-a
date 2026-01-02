@@ -1,0 +1,1 @@
+# Monitoramento-de-temperaturas-com-an-lise-estatistica-e-seguran-a
